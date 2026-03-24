@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">lab1</string>
+    <string name="Humidity_msg">humidity</string>
+    <string name="Hi_msg">HI :</string>
+    <string name="Celsius_msg">Deg . Celsius</string>
+    <string name="Celsius_out">28</string>
+    <string name="Humidity_out">50</string>
+    <string name="Hi_out"></string>
+    <string name="Celsius_down">-</string>
+    <string name="Celsius_up">+</string>
+    <string name="Humidity_down">-</string>
+    <string name="Humidity_up">+</string>
+</resources>

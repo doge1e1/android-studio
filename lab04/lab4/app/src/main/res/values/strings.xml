@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">lab4</string>
+    <string name="space"></string>
+    <string name="p0_0"></string>
+    <string name="output">位置</string>
+    <string name="output2"></string>
+    <string name="next">下一步</string>
+    <string name="coti">繼續走完</string>
+    <string name="restart">重新開始</string>
+</resources>
